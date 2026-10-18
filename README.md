@@ -11,11 +11,5 @@
 
 - Ask me about **anything related to compiler development, real-time or OS-dev.**
 
-![](https://raw.githubusercontent.com/re-masashi/github-stats/master/generated/overview.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/re-masashi/github-stats/master/generated/overview.svg#gh-light-mode-only)
-
-![](https://raw.githubusercontent.com/re-masashi/github-stats/master/generated/languages.svg#gh-dark-mode-only)
-![](https://raw.githubusercontent.com/re-masashi/github-stats/master/generated/languages.svg#gh-light-mode-only)
-
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/remasashi"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="re-masashi" /></a></p><br><br>
