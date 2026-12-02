@@ -9,7 +9,7 @@
 
 <!-- - I sometimes write articles on [dev.to/__masashi__](https://dev.to/__masashi__) -->
 
-- Ask me about **anything related to compiler development, real-time or OS-dev.**
+- Ask me about **anything related to compiler development, real-time or graphics stuff.**
 
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/remasashi"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="re-masashi" /></a></p><br><br>
